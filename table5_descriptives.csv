@@ -1,0 +1,39 @@
+Item,|Skewness|,|Kurtosis|,MLE Mean,MLE Std Dev,Log-Likelihood
+Adoption Ready Q1,0.0056,1.2793,3.0433,1.4081,-1382.54
+Adoption Ready Q2,0.0123,1.3279,2.9975,1.4294,-1394.34
+Adoption Ready Q3,0.0480,1.3287,3.0408,1.4262,-1392.54
+Adoption Ready Q4,0.0783,1.2808,3.0815,1.4001,-1378.04
+Ease of Use Q1,0.0521,1.3823,2.9771,1.4584,-1410.07
+Ease of Use Q2,0.0226,1.2088,3.0242,1.3631,-1357.02
+Ease of Use Q3,0.0364,1.2305,2.9847,1.3702,-1361.11
+Social Connectivity Q1,0.0340,1.2641,3.0191,1.3964,-1375.98
+Social Connectivity Q2,0.0006,1.2596,2.9949,1.3961,-1375.79
+Social Connectivity Q3,0.0091,1.2826,2.9783,1.3973,-1376.47
+Self-Efficacy Q1,0.0351,1.3128,2.9771,1.4194,-1388.81
+Self-Efficacy Q2,0.0618,1.2990,2.9529,1.4255,-1392.19
+Self-Efficacy Q3,0.0208,1.2775,3.0102,1.4060,-1381.38
+Self-Efficacy Q4,0.0445,1.3382,2.9541,1.4420,-1401.21
+Digital Engagement Q1,0.0032,1.2816,3.0255,1.4185,-1388.29
+Digital Engagement Q2,0.0199,1.3026,2.9796,1.4186,-1388.34
+Digital Engagement Q3,0.0156,1.2944,2.9758,1.4108,-1384.06
+Digital Engagement Q4,0.0216,1.2913,3.0153,1.4177,-1387.88
+Learning Adaptability Q1,0.0523,1.2525,2.9261,1.3886,-1371.60
+Learning Adaptability Q2,0.0078,1.2355,2.9924,1.3721,-1362.21
+Learning Adaptability Q3,0.0333,1.3186,2.9847,1.4069,-1381.86
+Learning Adaptability Q4,0.0716,1.2454,3.0561,1.3867,-1370.51
+Perceived Usefulness Q1,0.0119,1.2544,3.0013,1.3911,-1372.97
+Perceived Usefulness Q2,0.0627,1.3476,3.0752,1.4430,-1401.75
+Perceived Usefulness Q3,0.0675,1.2777,3.0764,1.4112,-1384.28
+Perceived Usefulness Q4,0.0240,1.2932,2.9682,1.4161,-1386.98
+Technology Anxiety Q1,0.0658,1.2805,2.9121,1.4092,-1383.15
+Technology Anxiety Q2,0.0585,1.3407,3.0892,1.4373,-1398.66
+Technology Anxiety Q3,0.0274,1.2792,2.9783,1.4036,-1380.04
+Technology Anxiety Q4,0.0645,1.3041,2.9287,1.4196,-1388.92
+Avoidance Behaviour Q1,0.0371,1.3150,2.9248,1.4234,-1391.04
+Avoidance Behaviour Q2,0.0313,1.3632,3.0064,1.4467,-1403.76
+Avoidance Behaviour Q3,0.0092,1.3200,2.9962,1.4209,-1389.66
+Avoidance Behaviour Q4,0.0225,1.2843,3.0051,1.4151,-1386.42
+Motivation to Use Q1,0.0715,1.3417,2.9707,1.4438,-1402.17
+Motivation to Use Q2,0.0076,1.3159,2.9631,1.4321,-1395.78
+Motivation to Use Q3,0.0478,1.3676,2.9809,1.4606,-1411.27
+Motivation to Use Q4,0.0243,1.2936,3.0510,1.4043,-1380.38

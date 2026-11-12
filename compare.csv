@@ -1,0 +1,39 @@
+row,S.No,Construct,published,generated,diff
+1,1,Adoption Ready (AR),8.8,8.79963209507789,3.68e-04
+2,1,Adoption Ready (AR),9.26,9.260571445127933,-5.71e-04
+3,1,Adoption Ready (AR),9.09,9.085595153449125,4.40e-03
+4,1,Adoption Ready (AR),8.98,8.97892678735763,1.07e-03
+5,2,Ease of Use (EoU),8.62,8.62481491235395,-4.81e-03
+6,2,Ease of Use (EoU),8.62,8.624795616268962,-4.80e-03
+7,2,Ease of Use (EoU),8.55,8.54646688973456,3.53e-03
+8,3,Social Connectivity (SC),9.19,9.192940916619948,-2.94e-03
+9,3,Social Connectivity (SC),8.98,8.980892009394568,-8.92e-04
+10,3,Social Connectivity (SC),9.07,9.066458062236837,3.54e-03
+11,4,Self-Efficacy (SE),8.52,8.516467595436643,3.53e-03
+12,4,Self-Efficacy (SE),9.28,9.275927881729595,4.07e-03
+13,4,Self-Efficacy (SE),9.17,9.165954112640337,4.05e-03
+14,4,Self-Efficacy (SE),8.67,8.669871288542621,1.29e-04
+15,5,Digital Engagement (DE),8.65,8.64545997376568,4.54e-03
+16,5,Digital Engagement (DE),8.65,8.646723607882747,3.28e-03
+17,5,Digital Engagement (DE),8.74,8.74339379436763,-3.39e-03
+18,5,Digital Engagement (DE),8.92,8.91980514530579,1.95e-04
+19,6,Learning Adaptability (LA),8.85,8.845556014913694,4.44e-03
+20,6,Learning Adaptability (LA),8.73,8.732983312158433,-2.98e-03
+21,6,Learning Adaptability (LA),8.99,8.989482315777904,5.18e-04
+22,6,Learning Adaptability (LA),8.61,8.611595088521634,-1.60e-03
+23,7,Perceived Usefulness (UF),8.73,8.733715718828174,-3.72e-03
+24,7,Perceived Usefulness (UF),8.79,8.793089474634954,-3.09e-03
+25,7,Perceived Usefulness (UF),8.86,8.864855987373629,-4.86e-03
+26,7,Perceived Usefulness (UF),9.13,9.128140769114411,1.86e-03
+27,8,Technology Anxiety (TA),8.66,8.659739025726688,2.61e-04
+28,8,Technology Anxiety (TA),8.91,8.91138755073089,-1.39e-03
+29,8,Technology Anxiety (TA),8.97,8.973931655089634,-3.93e-03
+30,8,Technology Anxiety (TA),8.54,8.537160330175999,2.84e-03
+31,9,Avoidance Behaviour (AB),8.99,8.98603588152115,3.96e-03
+32,9,Avoidance Behaviour (AB),8.64,8.636419298949834,3.58e-03
+33,9,Avoidance Behaviour (AB),8.55,8.552041274388223,-2.04e-03
+34,9,Avoidance Behaviour (AB),9.26,9.259108429802668,8.92e-04
+35,10,Motivation to Use (MTU),9.27,9.272505626459647,-2.51e-03
+36,10,Motivation to Use (MTU),9.15,9.14671787849317,3.28e-03
+37,10,Motivation to Use (MTU),8.74,8.743691015338698,-3.69e-03
+38,10,Motivation to Use (MTU),8.58,8.578137691205107,1.86e-03
